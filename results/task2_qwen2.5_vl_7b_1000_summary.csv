@@ -1,0 +1,2 @@
+Model,Samples,Correct,Incorrect,Overall_Accuracy,Yes_No_Samples,Yes_No_Accuracy,Multiple_Choice_Samples,Multiple_Choice_Accuracy
+Qwen2.5-VL-7B,1000,512,488,51.2,525,35.81,475,68.21
