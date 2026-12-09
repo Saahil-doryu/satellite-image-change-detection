@@ -1,0 +1,501 @@
+sample,condition,prediction,ground_truth,correct,response_time_seconds
+1,Original,D,YES,False,4.13
+1,Resolution,D,YES,False,4.34
+1,Brightness,D,YES,False,4.25
+1,JPEG Quality,D,YES,False,3.84
+1,Crop/Zoom,B,YES,False,3.94
+2,Original,A,A,True,4.07
+2,Resolution,A,A,True,4.09
+2,Brightness,A,A,True,4.13
+2,JPEG Quality,A,A,True,4.0
+2,Crop/Zoom,A,A,True,3.99
+3,Original,B,B,True,4.03
+3,Resolution,B,B,True,3.92
+3,Brightness,B,B,True,3.93
+3,JPEG Quality,B,B,True,3.96
+3,Crop/Zoom,B,B,True,3.89
+4,Original,B,YES,False,3.73
+4,Resolution,B,YES,False,3.76
+4,Brightness,B,YES,False,3.72
+4,JPEG Quality,D,YES,False,3.71
+4,Crop/Zoom,B,YES,False,3.73
+5,Original,D,B,False,4.0
+5,Resolution,A,B,False,3.93
+5,Brightness,D,B,False,3.94
+5,JPEG Quality,D,B,False,4.03
+5,Crop/Zoom,D,B,False,3.96
+6,Original,B,B,True,3.96
+6,Resolution,B,B,True,4.05
+6,Brightness,B,B,True,3.96
+6,JPEG Quality,B,B,True,3.97
+6,Crop/Zoom,B,B,True,4.05
+7,Original,B,B,True,3.94
+7,Resolution,B,B,True,3.93
+7,Brightness,B,B,True,3.99
+7,JPEG Quality,B,B,True,3.93
+7,Crop/Zoom,B,B,True,3.92
+8,Original,B,B,True,4.0
+8,Resolution,B,B,True,3.94
+8,Brightness,B,B,True,3.93
+8,JPEG Quality,B,B,True,3.94
+8,Crop/Zoom,B,B,True,3.97
+9,Original,B,NO,False,3.74
+9,Resolution,D,NO,False,3.76
+9,Brightness,D,NO,False,3.83
+9,JPEG Quality,B,NO,False,3.75
+9,Crop/Zoom,B,NO,False,3.74
+10,Original,B,B,True,3.99
+10,Resolution,B,B,True,3.92
+10,Brightness,B,B,True,3.92
+10,JPEG Quality,B,B,True,3.98
+10,Crop/Zoom,B,B,True,3.92
+11,Original,B,YES,False,3.78
+11,Resolution,B,YES,False,3.82
+11,Brightness,B,YES,False,3.81
+11,JPEG Quality,D,YES,False,3.77
+11,Crop/Zoom,D,YES,False,3.78
+12,Original,A,A,True,4.0
+12,Resolution,A,A,True,3.94
+12,Brightness,A,A,True,3.95
+12,JPEG Quality,A,A,True,4.04
+12,Crop/Zoom,A,A,True,3.94
+13,Original,B,YES,False,3.8
+13,Resolution,B,YES,False,3.86
+13,Brightness,B,YES,False,3.8
+13,JPEG Quality,B,YES,False,3.79
+13,Crop/Zoom,B,YES,False,3.81
+14,Original,D,YES,False,3.77
+14,Resolution,B,YES,False,3.77
+14,Brightness,B,YES,False,3.78
+14,JPEG Quality,D,YES,False,3.81
+14,Crop/Zoom,B,YES,False,3.76
+15,Original,A,B,False,3.92
+15,Resolution,A,B,False,4.01
+15,Brightness,B,B,True,3.91
+15,JPEG Quality,B,B,True,3.94
+15,Crop/Zoom,A,B,False,3.99
+16,Original,A,A,True,3.93
+16,Resolution,A,A,True,3.94
+16,Brightness,A,A,True,4.0
+16,JPEG Quality,A,A,True,3.93
+16,Crop/Zoom,A,A,True,3.92
+17,Original,B,B,True,3.97
+17,Resolution,B,B,True,3.92
+17,Brightness,B,B,True,3.92
+17,JPEG Quality,B,B,True,3.96
+17,Crop/Zoom,B,B,True,3.93
+18,Original,B,YES,False,3.75
+18,Resolution,B,YES,False,3.75
+18,Brightness,B,YES,False,3.82
+18,JPEG Quality,B,YES,False,3.75
+18,Crop/Zoom,B,YES,False,3.77
+19,Original,B,YES,False,3.87
+19,Resolution,B,YES,False,3.77
+19,Brightness,B,YES,False,3.75
+19,JPEG Quality,B,YES,False,3.8
+19,Crop/Zoom,B,YES,False,3.75
+20,Original,D,YES,False,3.76
+20,Resolution,D,YES,False,3.79
+20,Brightness,B,YES,False,3.78
+20,JPEG Quality,B,YES,False,3.75
+20,Crop/Zoom,D,YES,False,3.78
+21,Original,D,YES,False,3.84
+21,Resolution,B,YES,False,3.77
+21,Brightness,B,YES,False,3.79
+21,JPEG Quality,D,YES,False,3.86
+21,Crop/Zoom,B,YES,False,3.76
+22,Original,D,YES,False,3.78
+22,Resolution,D,YES,False,3.81
+22,Brightness,B,YES,False,3.76
+22,JPEG Quality,D,YES,False,3.76
+22,Crop/Zoom,B,YES,False,3.8
+23,Original,A,A,True,3.98
+23,Resolution,A,A,True,3.95
+23,Brightness,D,A,False,3.95
+23,JPEG Quality,A,A,True,4.02
+23,Crop/Zoom,A,A,True,3.93
+24,Original,B,B,True,3.94
+24,Resolution,B,B,True,3.99
+24,Brightness,B,B,True,3.91
+24,JPEG Quality,B,B,True,3.9
+24,Crop/Zoom,B,B,True,3.99
+25,Original,A,A,True,3.94
+25,Resolution,A,A,True,3.94
+25,Brightness,A,A,True,3.99
+25,JPEG Quality,A,A,True,3.94
+25,Crop/Zoom,A,A,True,3.92
+26,Original,B,B,True,3.96
+26,Resolution,B,B,True,3.93
+26,Brightness,B,B,True,3.93
+26,JPEG Quality,B,B,True,3.96
+26,Crop/Zoom,B,B,True,3.97
+27,Original,B,B,True,3.92
+27,Resolution,B,B,True,3.92
+27,Brightness,B,B,True,3.98
+27,JPEG Quality,B,B,True,3.92
+27,Crop/Zoom,D,B,False,3.94
+28,Original,B,B,True,4.03
+28,Resolution,B,B,True,3.94
+28,Brightness,B,B,True,3.94
+28,JPEG Quality,B,B,True,4.04
+28,Crop/Zoom,B,B,True,3.94
+29,Original,B,B,True,3.94
+29,Resolution,B,B,True,4.0
+29,Brightness,B,B,True,3.92
+29,JPEG Quality,B,B,True,3.94
+29,Crop/Zoom,B,B,True,3.99
+30,Original,B,YES,False,3.75
+30,Resolution,B,YES,False,3.75
+30,Brightness,B,YES,False,3.8
+30,JPEG Quality,B,YES,False,3.74
+30,Crop/Zoom,B,YES,False,3.74
+31,Original,B,B,True,3.94
+31,Resolution,B,B,True,4.0
+31,Brightness,B,B,True,3.92
+31,JPEG Quality,B,B,True,3.94
+31,Crop/Zoom,B,B,True,4.01
+32,Original,B,YES,False,3.76
+32,Resolution,B,YES,False,3.78
+32,Brightness,B,YES,False,3.85
+32,JPEG Quality,D,YES,False,3.74
+32,Crop/Zoom,B,YES,False,3.74
+33,Original,D,YES,False,3.8
+33,Resolution,D,YES,False,3.76
+33,Brightness,D,YES,False,3.76
+33,JPEG Quality,D,YES,False,3.78
+33,Crop/Zoom,D,YES,False,3.83
+34,Original,B,YES,False,3.75
+34,Resolution,B,YES,False,3.77
+34,Brightness,B,YES,False,3.87
+34,JPEG Quality,B,YES,False,3.76
+34,Crop/Zoom,B,YES,False,3.75
+35,Original,C,C,True,3.98
+35,Resolution,C,C,True,3.93
+35,Brightness,C,C,True,3.93
+35,JPEG Quality,C,C,True,3.95
+35,Crop/Zoom,C,C,True,3.94
+36,Original,D,A,False,4.07
+36,Resolution,A,A,True,4.09
+36,Brightness,A,A,True,4.03
+36,JPEG Quality,A,A,True,4.05
+36,Crop/Zoom,A,A,True,4.08
+37,Original,D,A,False,3.94
+37,Resolution,D,A,False,3.91
+37,Brightness,C,A,False,3.92
+37,JPEG Quality,A,A,True,4.0
+37,Crop/Zoom,D,A,False,3.92
+38,Original,A,A,True,3.93
+38,Resolution,B,A,False,4.03
+38,Brightness,B,A,False,3.92
+38,JPEG Quality,A,A,True,3.94
+38,Crop/Zoom,A,A,True,4.01
+39,Original,B,YES,False,3.76
+39,Resolution,B,YES,False,3.76
+39,Brightness,B,YES,False,3.81
+39,JPEG Quality,B,YES,False,3.75
+39,Crop/Zoom,B,YES,False,3.76
+40,Original,B,YES,False,3.8
+40,Resolution,B,YES,False,3.79
+40,Brightness,B,YES,False,3.75
+40,JPEG Quality,B,YES,False,3.76
+40,Crop/Zoom,B,YES,False,3.84
+41,Original,B,A,False,3.92
+41,Resolution,B,A,False,3.95
+41,Brightness,B,A,False,4.01
+41,JPEG Quality,B,A,False,3.93
+41,Crop/Zoom,A,A,True,3.93
+42,Original,B,YES,False,3.83
+42,Resolution,B,YES,False,3.76
+42,Brightness,B,YES,False,3.74
+42,JPEG Quality,B,YES,False,3.78
+42,Crop/Zoom,B,YES,False,3.76
+43,Original,B,NO,False,3.76
+43,Resolution,D,NO,False,3.76
+43,Brightness,D,NO,False,3.83
+43,JPEG Quality,B,NO,False,3.76
+43,Crop/Zoom,D,NO,False,3.76
+44,Original,B,YES,False,3.85
+44,Resolution,B,YES,False,3.77
+44,Brightness,B,YES,False,3.76
+44,JPEG Quality,B,YES,False,3.83
+44,Crop/Zoom,B,YES,False,3.75
+45,Original,A,A,True,3.94
+45,Resolution,A,A,True,3.95
+45,Brightness,A,A,True,3.93
+45,JPEG Quality,A,A,True,3.93
+45,Crop/Zoom,A,A,True,3.93
+46,Original,B,YES,False,3.81
+46,Resolution,D,YES,False,3.75
+46,Brightness,B,YES,False,3.76
+46,JPEG Quality,D,YES,False,3.83
+46,Crop/Zoom,B,YES,False,3.76
+47,Original,B,YES,False,3.76
+47,Resolution,D,YES,False,3.82
+47,Brightness,B,YES,False,3.76
+47,JPEG Quality,B,YES,False,3.76
+47,Crop/Zoom,B,YES,False,3.79
+48,Original,C,B,False,3.93
+48,Resolution,A,B,False,3.92
+48,Brightness,C,B,False,3.95
+48,JPEG Quality,C,B,False,3.98
+48,Crop/Zoom,A,B,False,3.94
+49,Original,B,YES,False,3.78
+49,Resolution,B,YES,False,3.84
+49,Brightness,D,YES,False,3.76
+49,JPEG Quality,B,YES,False,3.79
+49,Crop/Zoom,D,YES,False,3.86
+50,Original,A,A,True,3.93
+50,Resolution,B,A,False,3.94
+50,Brightness,B,A,False,3.98
+50,JPEG Quality,B,A,False,3.93
+50,Crop/Zoom,A,A,True,3.91
+51,Original,A,A,True,3.96
+51,Resolution,A,A,True,3.95
+51,Brightness,A,A,True,3.94
+51,JPEG Quality,A,A,True,3.95
+51,Crop/Zoom,A,A,True,4.0
+52,Original,B,YES,False,3.77
+52,Resolution,B,YES,False,3.79
+52,Brightness,B,YES,False,3.87
+52,JPEG Quality,B,YES,False,3.77
+52,Crop/Zoom,D,YES,False,3.76
+53,Original,A,A,True,4.0
+53,Resolution,A,A,True,3.94
+53,Brightness,A,A,True,3.93
+53,JPEG Quality,D,A,False,3.97
+53,Crop/Zoom,A,A,True,3.92
+54,Original,D,B,False,3.95
+54,Resolution,D,B,False,4.0
+54,Brightness,D,B,False,3.96
+54,JPEG Quality,D,B,False,3.94
+54,Crop/Zoom,D,B,False,3.95
+55,Original,B,A,False,3.99
+55,Resolution,B,A,False,3.94
+55,Brightness,B,A,False,3.96
+55,JPEG Quality,B,A,False,4.01
+55,Crop/Zoom,B,A,False,3.94
+56,Original,B,B,True,3.94
+56,Resolution,B,B,True,4.02
+56,Brightness,B,B,True,3.92
+56,JPEG Quality,B,B,True,3.95
+56,Crop/Zoom,C,B,False,4.04
+57,Original,A,A,True,3.93
+57,Resolution,A,A,True,3.93
+57,Brightness,A,A,True,3.99
+57,JPEG Quality,A,A,True,3.93
+57,Crop/Zoom,A,A,True,3.94
+58,Original,B,YES,False,3.81
+58,Resolution,D,YES,False,3.76
+58,Brightness,D,YES,False,3.77
+58,JPEG Quality,D,YES,False,3.78
+58,Crop/Zoom,D,YES,False,3.84
+59,Original,B,B,True,3.93
+59,Resolution,B,B,True,3.95
+59,Brightness,B,B,True,4.03
+59,JPEG Quality,B,B,True,3.93
+59,Crop/Zoom,B,B,True,3.96
+60,Original,A,B,False,4.04
+60,Resolution,A,B,False,3.95
+60,Brightness,A,B,False,3.94
+60,JPEG Quality,A,B,False,4.0
+60,Crop/Zoom,A,B,False,3.93
+61,Original,B,B,True,3.94
+61,Resolution,B,B,True,3.99
+61,Brightness,B,B,True,3.94
+61,JPEG Quality,B,B,True,3.94
+61,Crop/Zoom,D,B,False,3.97
+62,Original,D,A,False,3.95
+62,Resolution,D,A,False,3.93
+62,Brightness,D,A,False,3.95
+62,JPEG Quality,A,A,True,3.98
+62,Crop/Zoom,D,A,False,3.92
+63,Original,B,YES,False,3.77
+63,Resolution,B,YES,False,3.87
+63,Brightness,B,YES,False,3.76
+63,JPEG Quality,B,YES,False,3.77
+63,Crop/Zoom,B,YES,False,3.83
+64,Original,B,A,False,3.93
+64,Resolution,B,A,False,3.91
+64,Brightness,B,A,False,3.98
+64,JPEG Quality,B,A,False,3.92
+64,Crop/Zoom,B,A,False,3.91
+65,Original,B,B,True,3.97
+65,Resolution,B,B,True,3.96
+65,Brightness,B,B,True,3.93
+65,JPEG Quality,B,B,True,3.96
+65,Crop/Zoom,B,B,True,4.0
+66,Original,D,NO,False,3.74
+66,Resolution,D,NO,False,3.76
+66,Brightness,D,NO,False,3.84
+66,JPEG Quality,D,NO,False,3.74
+66,Crop/Zoom,D,NO,False,3.76
+67,Original,D,YES,False,3.8
+67,Resolution,D,YES,False,3.75
+67,Brightness,D,YES,False,3.75
+67,JPEG Quality,D,YES,False,3.79
+67,Crop/Zoom,B,YES,False,3.78
+68,Original,B,YES,False,3.75
+68,Resolution,B,YES,False,3.76
+68,Brightness,B,YES,False,3.84
+68,JPEG Quality,A,YES,False,3.77
+68,Crop/Zoom,B,YES,False,3.75
+69,Original,A,B,False,4.01
+69,Resolution,A,B,False,3.94
+69,Brightness,A,B,False,3.93
+69,JPEG Quality,A,B,False,3.99
+69,Crop/Zoom,A,B,False,3.93
+70,Original,B,B,True,3.92
+70,Resolution,B,B,True,3.96
+70,Brightness,B,B,True,3.93
+70,JPEG Quality,B,B,True,3.94
+70,Crop/Zoom,B,B,True,3.93
+71,Original,B,B,True,3.97
+71,Resolution,B,B,True,3.92
+71,Brightness,B,B,True,3.94
+71,JPEG Quality,B,B,True,4.01
+71,Crop/Zoom,B,B,True,3.94
+72,Original,B,A,False,3.95
+72,Resolution,B,A,False,4.03
+72,Brightness,B,A,False,3.94
+72,JPEG Quality,B,A,False,3.95
+72,Crop/Zoom,B,A,False,4.07
+73,Original,B,B,True,3.94
+73,Resolution,B,B,True,3.95
+73,Brightness,B,B,True,3.99
+73,JPEG Quality,B,B,True,3.92
+73,Crop/Zoom,B,B,True,3.93
+74,Original,D,NO,False,3.79
+74,Resolution,B,NO,False,3.77
+74,Brightness,D,NO,False,3.76
+74,JPEG Quality,D,NO,False,3.77
+74,Crop/Zoom,D,NO,False,3.85
+75,Original,D,YES,False,3.77
+75,Resolution,B,YES,False,3.8
+75,Brightness,D,YES,False,3.86
+75,JPEG Quality,D,YES,False,3.76
+75,Crop/Zoom,B,YES,False,3.77
+76,Original,B,B,True,3.99
+76,Resolution,B,B,True,3.93
+76,Brightness,B,B,True,3.94
+76,JPEG Quality,A,B,False,4.0
+76,Crop/Zoom,B,B,True,3.94
+77,Original,B,B,True,3.95
+77,Resolution,B,B,True,3.96
+77,Brightness,B,B,True,4.02
+77,JPEG Quality,B,B,True,3.95
+77,Crop/Zoom,B,B,True,3.96
+78,Original,B,YES,False,3.87
+78,Resolution,D,YES,False,3.78
+78,Brightness,D,YES,False,3.79
+78,JPEG Quality,B,YES,False,3.89
+78,Crop/Zoom,B,YES,False,3.78
+79,Original,A,A,True,4.08
+79,Resolution,A,A,True,4.15
+79,Brightness,A,A,True,4.07
+79,JPEG Quality,A,A,True,4.08
+79,Crop/Zoom,A,A,True,4.12
+80,Original,B,B,True,3.93
+80,Resolution,B,B,True,3.94
+80,Brightness,A,B,False,3.99
+80,JPEG Quality,B,B,True,3.96
+80,Crop/Zoom,B,B,True,3.94
+81,Original,B,YES,False,3.77
+81,Resolution,B,YES,False,3.85
+81,Brightness,B,YES,False,3.75
+81,JPEG Quality,B,YES,False,3.77
+81,Crop/Zoom,D,YES,False,3.86
+82,Original,B,A,False,3.93
+82,Resolution,A,A,True,3.95
+82,Brightness,A,A,True,4.0
+82,JPEG Quality,A,A,True,3.93
+82,Crop/Zoom,A,A,True,3.94
+83,Original,B,YES,False,3.83
+83,Resolution,D,YES,False,3.77
+83,Brightness,D,YES,False,3.77
+83,JPEG Quality,D,YES,False,3.77
+83,Crop/Zoom,D,YES,False,3.84
+84,Original,B,B,True,3.94
+84,Resolution,B,B,True,3.95
+84,Brightness,B,B,True,4.05
+84,JPEG Quality,B,B,True,3.94
+84,Crop/Zoom,B,B,True,3.95
+85,Original,A,A,True,4.05
+85,Resolution,A,A,True,3.95
+85,Brightness,A,A,True,3.95
+85,JPEG Quality,A,A,True,3.98
+85,Crop/Zoom,A,A,True,3.93
+86,Original,C,B,False,3.93
+86,Resolution,C,B,False,3.99
+86,Brightness,C,B,False,3.95
+86,JPEG Quality,C,B,False,3.94
+86,Crop/Zoom,B,B,True,3.97
+87,Original,B,YES,False,3.83
+87,Resolution,B,YES,False,3.78
+87,Brightness,B,YES,False,3.78
+87,JPEG Quality,B,YES,False,3.89
+87,Crop/Zoom,D,YES,False,3.77
+88,Original,B,YES,False,3.76
+88,Resolution,B,YES,False,3.83
+88,Brightness,B,YES,False,3.78
+88,JPEG Quality,B,YES,False,3.77
+88,Crop/Zoom,B,YES,False,3.83
+89,Original,A,A,True,3.97
+89,Resolution,A,A,True,3.93
+89,Brightness,A,A,True,3.96
+89,JPEG Quality,A,A,True,4.0
+89,Crop/Zoom,A,A,True,3.92
+90,Original,B,B,True,3.95
+90,Resolution,B,B,True,4.07
+90,Brightness,B,B,True,3.95
+90,JPEG Quality,B,B,True,3.97
+90,Crop/Zoom,B,B,True,4.05
+91,Original,A,A,True,3.94
+91,Resolution,A,A,True,3.93
+91,Brightness,A,A,True,4.01
+91,JPEG Quality,A,A,True,3.93
+91,Crop/Zoom,A,A,True,3.93
+92,Original,C,A,False,3.98
+92,Resolution,A,A,True,3.94
+92,Brightness,A,A,True,3.94
+92,JPEG Quality,C,A,False,4.01
+92,Crop/Zoom,A,A,True,3.95
+93,Original,B,B,True,3.95
+93,Resolution,B,B,True,3.96
+93,Brightness,B,B,True,4.0
+93,JPEG Quality,B,B,True,3.94
+93,Crop/Zoom,B,B,True,3.96
+94,Original,A,A,True,4.16
+94,Resolution,A,A,True,4.08
+94,Brightness,A,A,True,4.1
+94,JPEG Quality,A,A,True,4.16
+94,Crop/Zoom,D,A,False,4.09
+95,Original,B,YES,False,3.79
+95,Resolution,B,YES,False,3.87
+95,Brightness,B,YES,False,3.76
+95,JPEG Quality,B,YES,False,3.77
+95,Crop/Zoom,B,YES,False,3.84
+96,Original,B,YES,False,3.77
+96,Resolution,B,YES,False,3.78
+96,Brightness,B,YES,False,3.81
+96,JPEG Quality,B,YES,False,3.76
+96,Crop/Zoom,B,YES,False,3.77
+97,Original,B,YES,False,3.77
+97,Resolution,B,YES,False,3.83
+97,Brightness,B,YES,False,3.76
+97,JPEG Quality,B,YES,False,3.78
+97,Crop/Zoom,B,YES,False,3.84
+98,Original,A,A,True,3.96
+98,Resolution,A,A,True,3.97
+98,Brightness,A,A,True,4.03
+98,JPEG Quality,A,A,True,3.96
+98,Crop/Zoom,A,A,True,3.96
+99,Original,B,YES,False,3.82
+99,Resolution,B,YES,False,3.78
+99,Brightness,B,YES,False,3.77
+99,JPEG Quality,B,YES,False,3.81
+99,Crop/Zoom,B,YES,False,3.85
+100,Original,C,B,False,3.92
+100,Resolution,B,B,True,3.95
+100,Brightness,C,B,False,4.05
+100,JPEG Quality,C,B,False,3.92
+100,Crop/Zoom,B,B,True,3.95
